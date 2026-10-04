@@ -1,0 +1,821 @@
+{
+  "metadata": {
+    "created_utc": "2026-10-03T18:07:04.037679+00:00",
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "numpy": "2.5.3",
+    "platform": "Linux-7.0.0-34-generic-x86_64-with-glibc2.39",
+    "cpu": "AMD Ryzen 7 5800H with Radeon Graphics",
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "arguments": {
+      "command": "saved",
+      "output": "03-glove/results/saved"
+    },
+    "sources": {
+      "questions-words.txt": {
+        "url": "https://raw.githubusercontent.com/tmikolov/word2vec/master/questions-words.txt",
+        "sha256": "8c29b3332afc46f3fb8be04cb5297bf96f39aa7131272dff57869b4485b22a36"
+      },
+      "wordsim353.zip": {
+        "url": "https://www.gabrilovich.com/resources/data/wordsim353/wordsim353.zip",
+        "sha256": "4f12a5fe9650184662306f8ae72c7e6bb44c2627e0275e9f9c6eb067e3441a22"
+      }
+    },
+    "code_sha256": {
+      "glove.py": "114e7e3c915f64ff6f326f50ddbdbe9ad2fa6b658739dd007bf5fd9a7503d902",
+      "evaluate.py": "f00ac55ca5c1b6c5f405a751aaee8be7dae081d8dc509120e99368193bfcd0bd"
+    },
+    "vocabulary_size": 21681,
+    "note": "Existing artifacts, evaluated over a shared vocabulary. Training provenance, epochs and timing are unverified; no timing inferred from file timestamps.",
+    "complete": true
+  },
+  "measurements": [
+    {
+      "model": "GloVe W",
+      "seed": null,
+      "epoch": null,
+      "evaluation_seconds": 1.3248043819985469,
+      "embedding_sha256": "6fabee732e5ad523a6eee53788c5328cf6a4325668a4229a305060edc09b255c",
+      "vocabulary_sha256": "0b70ca47ef69aff99b5c359453dc89c1772de779417769b6731165e2ab1a7b80",
+      "analogy_total": 19544,
+      "analogy_covered": 8995,
+      "analogy_accuracy": 0.014452473596442469,
+      "analogy_top5": 0.04535853251806559,
+      "analogy_mrr": 0.03427198521943497,
+      "categories": {
+        "capital-common-countries": {
+          "total": 506,
+          "covered": 342,
+          "correct": 8,
+          "top5": 33
+        },
+        "capital-world": {
+          "total": 4524,
+          "covered": 677,
+          "correct": 7,
+          "top5": 26
+        },
+        "currency": {
+          "total": 866,
+          "covered": 54,
+          "correct": 0,
+          "top5": 0
+        },
+        "city-in-state": {
+          "total": 2467,
+          "covered": 913,
+          "correct": 5,
+          "top5": 33
+        },
+        "family": {
+          "total": 506,
+          "covered": 272,
+          "correct": 38,
+          "top5": 79
+        },
+        "gram1-adjective-to-adverb": {
+          "total": 992,
+          "covered": 506,
+          "correct": 3,
+          "top5": 4
+        },
+        "gram2-opposite": {
+          "total": 812,
+          "covered": 182,
+          "correct": 0,
+          "top5": 3
+        },
+        "gram3-comparative": {
+          "total": 1332,
+          "covered": 930,
+          "correct": 9,
+          "top5": 30
+        },
+        "gram4-superlative": {
+          "total": 1122,
+          "covered": 380,
+          "correct": 2,
+          "top5": 7
+        },
+        "gram5-present-participle": {
+          "total": 1056,
+          "covered": 756,
+          "correct": 3,
+          "top5": 7
+        },
+        "gram6-nationality-adjective": {
+          "total": 1599,
+          "covered": 1371,
+          "correct": 29,
+          "top5": 103
+        },
+        "gram7-past-tense": {
+          "total": 1560,
+          "covered": 1190,
+          "correct": 16,
+          "top5": 43
+        },
+        "gram8-plural": {
+          "total": 1332,
+          "covered": 870,
+          "correct": 7,
+          "top5": 35
+        },
+        "gram9-plural-verbs": {
+          "total": 870,
+          "covered": 552,
+          "correct": 3,
+          "top5": 5
+        }
+      },
+      "similarity_total": 353,
+      "similarity_covered": 303,
+      "similarity_spearman": 0.24956111757799038,
+      "neighbours": {
+        "france": [
+          {
+            "word": "russia",
+            "cosine": 0.9647546776700577
+          },
+          {
+            "word": "spain",
+            "cosine": 0.9471785558423126
+          },
+          {
+            "word": "england",
+            "cosine": 0.9460103977373924
+          },
+          {
+            "word": "germany",
+            "cosine": 0.9295911054081607
+          },
+          {
+            "word": "austria",
+            "cosine": 0.9284790675228299
+          },
+          {
+            "word": "london",
+            "cosine": 0.9188154021664686
+          }
+        ],
+        "king": [
+          {
+            "word": "emperor",
+            "cosine": 0.9619810137949306
+          },
+          {
+            "word": "alexander",
+            "cosine": 0.9617417736713224
+          },
+          {
+            "word": "ii",
+            "cosine": 0.9599711743930036
+          },
+          {
+            "word": "iii",
+            "cosine": 0.9293695272564162
+          },
+          {
+            "word": "albert",
+            "cosine": 0.9119162593198704
+          },
+          {
+            "word": "darwin",
+            "cosine": 0.9108042176419453
+          }
+        ],
+        "three": [
+          {
+            "word": "four",
+            "cosine": 0.9931427398673665
+          },
+          {
+            "word": "five",
+            "cosine": 0.9892491078276864
+          },
+          {
+            "word": "two",
+            "cosine": 0.9777825026010828
+          },
+          {
+            "word": "six",
+            "cosine": 0.9764968990109628
+          },
+          {
+            "word": "seven",
+            "cosine": 0.9617979420337897
+          },
+          {
+            "word": "eight",
+            "cosine": 0.9465655497987101
+          }
+        ],
+        "computer": [
+          {
+            "word": "software",
+            "cosine": 0.9397061341618178
+          },
+          {
+            "word": "video",
+            "cosine": 0.9153512596460692
+          },
+          {
+            "word": "operating",
+            "cosine": 0.9104892134297549
+          },
+          {
+            "word": "design",
+            "cosine": 0.89784502325231
+          },
+          {
+            "word": "system",
+            "cosine": 0.8926556371925475
+          },
+          {
+            "word": "market",
+            "cosine": 0.8764314796744117
+          }
+        ],
+        "woman": [
+          {
+            "word": "child",
+            "cosine": 0.96715838138726
+          },
+          {
+            "word": "love",
+            "cosine": 0.9059550278014875
+          },
+          {
+            "word": "man",
+            "cosine": 0.8948777175323511
+          },
+          {
+            "word": "birth",
+            "cosine": 0.8897409502058792
+          },
+          {
+            "word": "marriage",
+            "cosine": 0.878064943082342
+          },
+          {
+            "word": "mother",
+            "cosine": 0.8768911794079851
+          }
+        ],
+        "water": [
+          {
+            "word": "weight",
+            "cosine": 0.902887048687601
+          },
+          {
+            "word": "level",
+            "cosine": 0.9003977226033396
+          },
+          {
+            "word": "lower",
+            "cosine": 0.8995545281115342
+          },
+          {
+            "word": "range",
+            "cosine": 0.8973193547870604
+          },
+          {
+            "word": "low",
+            "cosine": 0.8921044593646664
+          },
+          {
+            "word": "higher",
+            "cosine": 0.8889678444415532
+          }
+        ]
+      },
+      "zero_vectors": 0
+    },
+    {
+      "model": "GloVe W+Wc",
+      "seed": null,
+      "epoch": null,
+      "evaluation_seconds": 1.3002453110020724,
+      "embedding_sha256": "43953cf62cc68620543d24cfd50b023291ba5b930aa5fda1d75797abd56a75a2",
+      "vocabulary_sha256": "0b70ca47ef69aff99b5c359453dc89c1772de779417769b6731165e2ab1a7b80",
+      "analogy_total": 19544,
+      "analogy_covered": 8995,
+      "analogy_accuracy": 0.012340188993885491,
+      "analogy_top5": 0.04046692607003891,
+      "analogy_mrr": 0.03076076247972869,
+      "categories": {
+        "capital-common-countries": {
+          "total": 506,
+          "covered": 342,
+          "correct": 12,
+          "top5": 34
+        },
+        "capital-world": {
+          "total": 4524,
+          "covered": 677,
+          "correct": 8,
+          "top5": 31
+        },
+        "currency": {
+          "total": 866,
+          "covered": 54,
+          "correct": 0,
+          "top5": 0
+        },
+        "city-in-state": {
+          "total": 2467,
+          "covered": 913,
+          "correct": 11,
+          "top5": 48
+        },
+        "family": {
+          "total": 506,
+          "covered": 272,
+          "correct": 19,
+          "top5": 57
+        },
+        "gram1-adjective-to-adverb": {
+          "total": 992,
+          "covered": 506,
+          "correct": 0,
+          "top5": 5
+        },
+        "gram2-opposite": {
+          "total": 812,
+          "covered": 182,
+          "correct": 0,
+          "top5": 0
+        },
+        "gram3-comparative": {
+          "total": 1332,
+          "covered": 930,
+          "correct": 15,
+          "top5": 35
+        },
+        "gram4-superlative": {
+          "total": 1122,
+          "covered": 380,
+          "correct": 2,
+          "top5": 8
+        },
+        "gram5-present-participle": {
+          "total": 1056,
+          "covered": 756,
+          "correct": 0,
+          "top5": 3
+        },
+        "gram6-nationality-adjective": {
+          "total": 1599,
+          "covered": 1371,
+          "correct": 27,
+          "top5": 78
+        },
+        "gram7-past-tense": {
+          "total": 1560,
+          "covered": 1190,
+          "correct": 7,
+          "top5": 29
+        },
+        "gram8-plural": {
+          "total": 1332,
+          "covered": 870,
+          "correct": 8,
+          "top5": 29
+        },
+        "gram9-plural-verbs": {
+          "total": 870,
+          "covered": 552,
+          "correct": 2,
+          "top5": 7
+        }
+      },
+      "similarity_total": 353,
+      "similarity_covered": 303,
+      "similarity_spearman": 0.24317529399284518,
+      "neighbours": {
+        "france": [
+          {
+            "word": "russia",
+            "cosine": 0.9722082345872931
+          },
+          {
+            "word": "spain",
+            "cosine": 0.9678356137872421
+          },
+          {
+            "word": "england",
+            "cosine": 0.9414129082557285
+          },
+          {
+            "word": "austria",
+            "cosine": 0.9259166748865628
+          },
+          {
+            "word": "japan",
+            "cosine": 0.9254436315732444
+          },
+          {
+            "word": "germany",
+            "cosine": 0.923504876293189
+          }
+        ],
+        "king": [
+          {
+            "word": "alexander",
+            "cosine": 0.9677579212363678
+          },
+          {
+            "word": "emperor",
+            "cosine": 0.9660949505798492
+          },
+          {
+            "word": "aaron",
+            "cosine": 0.9575095131113229
+          },
+          {
+            "word": "ii",
+            "cosine": 0.9548795480902532
+          },
+          {
+            "word": "albert",
+            "cosine": 0.9490391958525773
+          },
+          {
+            "word": "peter",
+            "cosine": 0.9449152224760589
+          }
+        ],
+        "three": [
+          {
+            "word": "four",
+            "cosine": 0.9935971845535743
+          },
+          {
+            "word": "five",
+            "cosine": 0.9910712911735514
+          },
+          {
+            "word": "two",
+            "cosine": 0.9808063241069914
+          },
+          {
+            "word": "six",
+            "cosine": 0.9789601331971899
+          },
+          {
+            "word": "seven",
+            "cosine": 0.9656184877026085
+          },
+          {
+            "word": "eight",
+            "cosine": 0.9541160310559932
+          }
+        ],
+        "computer": [
+          {
+            "word": "software",
+            "cosine": 0.9478441895121198
+          },
+          {
+            "word": "video",
+            "cosine": 0.9250099728972769
+          },
+          {
+            "word": "operating",
+            "cosine": 0.9193079432649781
+          },
+          {
+            "word": "design",
+            "cosine": 0.9153364236994981
+          },
+          {
+            "word": "industry",
+            "cosine": 0.9069434063639613
+          },
+          {
+            "word": "system",
+            "cosine": 0.8960345504835783
+          }
+        ],
+        "woman": [
+          {
+            "word": "child",
+            "cosine": 0.9639585893894728
+          },
+          {
+            "word": "man",
+            "cosine": 0.9070402486855561
+          },
+          {
+            "word": "love",
+            "cosine": 0.8905845884170411
+          },
+          {
+            "word": "doctor",
+            "cosine": 0.8869198977418715
+          },
+          {
+            "word": "she",
+            "cosine": 0.8842890177042391
+          },
+          {
+            "word": "death",
+            "cosine": 0.8794014368638954
+          }
+        ],
+        "water": [
+          {
+            "word": "deep",
+            "cosine": 0.9398606851493478
+          },
+          {
+            "word": "level",
+            "cosine": 0.9165742296891412
+          },
+          {
+            "word": "weight",
+            "cosine": 0.9144299637640487
+          },
+          {
+            "word": "range",
+            "cosine": 0.8994185889778032
+          },
+          {
+            "word": "block",
+            "cosine": 0.8954802234928817
+          },
+          {
+            "word": "base",
+            "cosine": 0.8933352531686177
+          }
+        ]
+      },
+      "zero_vectors": 0
+    },
+    {
+      "model": "Word2Vec",
+      "seed": null,
+      "epoch": null,
+      "evaluation_seconds": 1.3143393549980829,
+      "embedding_sha256": "da8544cbfc1f153a49d3fa0c912e3ab2c229988c271afa2731bfaa2319b520ea",
+      "vocabulary_sha256": "0b70ca47ef69aff99b5c359453dc89c1772de779417769b6731165e2ab1a7b80",
+      "analogy_total": 19544,
+      "analogy_covered": 8995,
+      "analogy_accuracy": 0.03357420789327404,
+      "analogy_top5": 0.08504724847137299,
+      "analogy_mrr": 0.06304815805482318,
+      "categories": {
+        "capital-common-countries": {
+          "total": 506,
+          "covered": 342,
+          "correct": 15,
+          "top5": 44
+        },
+        "capital-world": {
+          "total": 4524,
+          "covered": 677,
+          "correct": 16,
+          "top5": 49
+        },
+        "currency": {
+          "total": 866,
+          "covered": 54,
+          "correct": 0,
+          "top5": 0
+        },
+        "city-in-state": {
+          "total": 2467,
+          "covered": 913,
+          "correct": 22,
+          "top5": 90
+        },
+        "family": {
+          "total": 506,
+          "covered": 272,
+          "correct": 57,
+          "top5": 94
+        },
+        "gram1-adjective-to-adverb": {
+          "total": 992,
+          "covered": 506,
+          "correct": 1,
+          "top5": 3
+        },
+        "gram2-opposite": {
+          "total": 812,
+          "covered": 182,
+          "correct": 6,
+          "top5": 14
+        },
+        "gram3-comparative": {
+          "total": 1332,
+          "covered": 930,
+          "correct": 33,
+          "top5": 96
+        },
+        "gram4-superlative": {
+          "total": 1122,
+          "covered": 380,
+          "correct": 10,
+          "top5": 21
+        },
+        "gram5-present-participle": {
+          "total": 1056,
+          "covered": 756,
+          "correct": 7,
+          "top5": 21
+        },
+        "gram6-nationality-adjective": {
+          "total": 1599,
+          "covered": 1371,
+          "correct": 78,
+          "top5": 195
+        },
+        "gram7-past-tense": {
+          "total": 1560,
+          "covered": 1190,
+          "correct": 21,
+          "top5": 60
+        },
+        "gram8-plural": {
+          "total": 1332,
+          "covered": 870,
+          "correct": 27,
+          "top5": 57
+        },
+        "gram9-plural-verbs": {
+          "total": 870,
+          "covered": 552,
+          "correct": 9,
+          "top5": 21
+        }
+      },
+      "similarity_total": 353,
+      "similarity_covered": 303,
+      "similarity_spearman": 0.4073942342083785,
+      "neighbours": {
+        "france": [
+          {
+            "word": "spain",
+            "cosine": 0.7639301754431966
+          },
+          {
+            "word": "italy",
+            "cosine": 0.7634443322954356
+          },
+          {
+            "word": "provence",
+            "cosine": 0.7234552834472808
+          },
+          {
+            "word": "portugal",
+            "cosine": 0.7190181679786221
+          },
+          {
+            "word": "toulouse",
+            "cosine": 0.7139170670812982
+          },
+          {
+            "word": "cologne",
+            "cosine": 0.7110468990087008
+          }
+        ],
+        "king": [
+          {
+            "word": "castile",
+            "cosine": 0.8281385981375445
+          },
+          {
+            "word": "alfonso",
+            "cosine": 0.8106678437879994
+          },
+          {
+            "word": "prince",
+            "cosine": 0.809193304145597
+          },
+          {
+            "word": "trebizond",
+            "cosine": 0.8087576880843926
+          },
+          {
+            "word": "afonso",
+            "cosine": 0.805783588196431
+          },
+          {
+            "word": "aragon",
+            "cosine": 0.7927547231152672
+          }
+        ],
+        "three": [
+          {
+            "word": "four",
+            "cosine": 0.9442925010026422
+          },
+          {
+            "word": "five",
+            "cosine": 0.9310320105690146
+          },
+          {
+            "word": "six",
+            "cosine": 0.9280976251428085
+          },
+          {
+            "word": "seven",
+            "cosine": 0.8822872724209267
+          },
+          {
+            "word": "eight",
+            "cosine": 0.8616870573581699
+          },
+          {
+            "word": "two",
+            "cosine": 0.8507902882370515
+          }
+        ],
+        "computer": [
+          {
+            "word": "iigs",
+            "cosine": 0.7681420125922759
+          },
+          {
+            "word": "design",
+            "cosine": 0.766341191465006
+          },
+          {
+            "word": "computers",
+            "cosine": 0.7596260748345414
+          },
+          {
+            "word": "software",
+            "cosine": 0.7348779950443983
+          },
+          {
+            "word": "cpu",
+            "cosine": 0.734206564902681
+          },
+          {
+            "word": "hardware",
+            "cosine": 0.7316653341420878
+          }
+        ],
+        "woman": [
+          {
+            "word": "child",
+            "cosine": 0.7602681584231298
+          },
+          {
+            "word": "bride",
+            "cosine": 0.7400524968714753
+          },
+          {
+            "word": "marriage",
+            "cosine": 0.7088319125057903
+          },
+          {
+            "word": "lover",
+            "cosine": 0.7070938087783327
+          },
+          {
+            "word": "marry",
+            "cosine": 0.6762863742387676
+          },
+          {
+            "word": "estranged",
+            "cosine": 0.6742024038614622
+          }
+        ],
+        "water": [
+          {
+            "word": "lower",
+            "cosine": 0.672781074050776
+          },
+          {
+            "word": "weight",
+            "cosine": 0.6641509353706444
+          },
+          {
+            "word": "sheep",
+            "cosine": 0.6622254089174764
+          },
+          {
+            "word": "fleshy",
+            "cosine": 0.6604566279992266
+          },
+          {
+            "word": "oxygen",
+            "cosine": 0.6559410654754381
+          },
+          {
+            "word": "light",
+            "cosine": 0.6535699209331295
+          }
+        ]
+      },
+      "zero_vectors": 0
+    }
+  ],
+  "epochs": []
+}
