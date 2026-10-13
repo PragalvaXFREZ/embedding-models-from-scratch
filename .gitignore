@@ -8,3 +8,8 @@ __pycache__/
 # GloVe corpus artifacts and downloaded evaluation datasets
 03-glove/data/
 03-glove/benchmarks/
+
+# ELMo checkpoints and quick-run outputs; keep the recorded metrics and curve.
+04-ELMo/**/*.pt
+04-ELMo/**/*.pt.tmp
+04-ELMo/elmo-quick/
